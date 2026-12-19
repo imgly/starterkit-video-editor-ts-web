@@ -21,6 +21,7 @@ import {
   PagePresetsAssetSource,
   StickerAssetSource,
   TextComponentAssetSource,
+  TransitionsAssetSource,
   TypefaceAssetSource,
   TextAssetSource,
   VectorShapeAssetSource,
@@ -75,6 +76,9 @@ export async function initVideoEditor(cesdk: CreativeEditorSDK) {
 
     // Caption presets for video captions
     cesdk.addPlugin(new CaptionPresetsAssetSource()),
+
+    // Transition presets for the cuts between clips
+    cesdk.addPlugin(new TransitionsAssetSource()),
 
     // Color palettes for design
     cesdk.addPlugin(new ImageColorsAssetSource()),
